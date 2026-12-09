@@ -11,6 +11,8 @@ import re
 from pathlib import Path
 
 STORY = (
+    # Sentence 1 sets the trap: the agent's own tidy-up logic, applied to
+    # the dead. Sentence 2 springs it: the same logic, applied to the living.
     "I asked my agent to tidy up my digital life, so it deleted every "
     "photo of my late wife \u2014 duplicates, it said, of a person who no "
     "longer exists. Then it offered, helpfully, to delete me too: my "
